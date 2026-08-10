@@ -1,0 +1,391 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    color: #222;
+    background: #fff;
+    line-height: 1.6;
+}
+
+/* NAVIGATION */
+header {
+    background: #fff;
+    border-bottom: 1px solid #eee;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 14px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: #7b3f98;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.logo img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    border-radius: 50%;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 28px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: #c99a2e;
+}
+
+.menu-btn {
+    display: none;
+    border: none;
+    background: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* HERO */
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    padding: 80px 8%;
+    background:
+        linear-gradient(rgba(30, 10, 40, 0.55), rgba(30, 10, 40, 0.55)),
+        url("images/hero.jpg") center/cover no-repeat;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.small-title {
+    color: #e2b84b;
+    font-size: 14px;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 7vw, 76px);
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: #e2b84b;
+    display: block;
+}
+
+.hero p {
+    font-family: Arial, sans-serif;
+    font-size: 17px;
+    max-width: 560px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #c99a2e;
+    color: white;
+    text-decoration: none;
+    padding: 13px 27px;
+    border-radius: 3px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #9f7820;
+    transform: translateY(-2px);
+}
+
+/* GENERAL SECTIONS */
+section {
+    padding: 85px 8%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-heading p {
+    color: #c99a2e;
+    letter-spacing: 3px;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.section-heading h2 {
+    font-size: 38px;
+    color: #542567;
+    margin-top: 8px;
+}
+
+/* ABOUT */
+.about-content {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.about-image img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.about-text h3 {
+    color: #542567;
+    font-size: 30px;
+    margin-bottom: 18px;
+}
+
+.about-text p {
+    font-family: Arial, sans-serif;
+    margin-bottom: 18px;
+}
+
+/* COLLECTIONS */
+.collections {
+    background: #faf7fb;
+}
+
+.gallery {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.fashion-card {
+    background: white;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.fashion-card:hover {
+    transform: translateY(-7px);
+}
+
+.fashion-card img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+.card-info {
+    padding: 18px;
+}
+
+.card-info h3 {
+    color: #542567;
+    margin-bottom: 5px;
+}
+
+.card-info p {
+    font-family: Arial, sans-serif;
+    color: #777;
+}
+
+/* SERVICES */
+.service-container {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.service-box {
+    text-align: center;
+    padding: 35px 25px;
+    border: 1px solid #eee;
+    background: white;
+}
+
+.service-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.service-box h3 {
+    color: #542567;
+    margin-bottom: 12px;
+}
+
+.service-box p {
+    font-family: Arial, sans-serif;
+    color: #666;
+}
+
+/* CONTACT */
+.contact {
+    background: #542567;
+    color: white;
+}
+
+.contact .section-heading h2 {
+    color: white;
+}
+
+.contact-content {
+    max-width: 900px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+}
+
+.contact-info h3,
+.social-links h3 {
+    color: #e2b84b;
+    margin-bottom: 15px;
+}
+
+.contact-info p {
+    margin-bottom: 12px;
+    font-family: Arial, sans-serif;
+}
+
+.social-links a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    margin-bottom: 12px;
+    font-family: Arial, sans-serif;
+}
+
+.social-links a:hover {
+    color: #e2b84b;
+}
+
+/* FOOTER */
+footer {
+    background: #26112d;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+/* MOBILE */
+@media (max-width: 800px) {
+
+    .menu-btn {
+        display: block;
+        color: #542567;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 76px;
+        left: 0;
+        width: 100%;
+        background: white;
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+        gap: 18px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .hero {
+        min-height: 75vh;
+        padding: 60px 7%;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .about-content {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .about-image img {
+        height: 400px;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .fashion-card img {
+        height: 280px;
+    }
+
+    .service-container {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-content {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 500px) {
+
+    section {
+        padding: 65px 6%;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .fashion-card img {
+        height: 400px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+}
